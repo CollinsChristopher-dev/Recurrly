@@ -30,9 +30,26 @@
         {
           "backgroundColor": "#208AEF",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 76,
+          "resizeMode": "contain",
+          "dark": {
+            "backgroundColor": "#00000"
+          }
         }
-      ]
+      ],
+      [
+        "expo-font",
+        {
+          "fonts": [
+            "./assets/fonts/PlusJakartaSans-Regular.tff",
+            "./assets/fonts/PlusJakartaSans-Bold.tff",
+            "./assets/fonts/PlusJakartaSans-Medium.tff",
+            "./assets/fonts/PlusJakartaSans-SemiBold.tff",
+            "./assets/fonts/PlusJakartaSans-Light.tff"
+          ]
+        }
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,
