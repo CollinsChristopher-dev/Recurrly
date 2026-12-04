@@ -1,15 +1,18 @@
-import { View, Text, SafeAreaView } from 'react-native';
+import { Text, SafeAreaView } from 'react-native';
 import React from 'react'
 import {Link} from "expo-router"
 
+
+
 const SignIn = () => {
   return (
-    <SafeAreaView style={{ flex: 1, paddingHorizontal: 20 }}>
-      <View>
+      <SafeAreaView className="flex-1 p-5 bg-background">
         <Text>SignIn</Text>
          <Link href="/(auth)/sign-up">Create Account</Link>
-      </View>
-    </SafeAreaView>
+         <Link href="/(tabs)" replace>
+  Go to Home
+</Link>
+      </SafeAreaView>
   )
 }
 
